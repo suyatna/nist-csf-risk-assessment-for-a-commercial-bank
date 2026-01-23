@@ -44,7 +44,7 @@ Penilaian risiko dilakukan untuk melihat seberapa rentan aset penting bank terha
 | Funds | Theft                     | Brankas atau tempat penyimpanan fisik dana tidak terkunci dengan baik, memungkinkan pencurian internal atau eksternal.                                 | 2           | 2      | 4         |
 | Funds | Supply chain disruption   | Keterlambatan pengiriman uang tunai atau dokumen penting akibat bencana atau masalah logistik bisa mengganggu operasional harian.                      | 1           | 3      | 3         |
 
-**Notes**
+**Notes:**
 
 Risiko seperti pembobolan email bisnis dan basis data pengguna biasanya muncul karena human error atau konfigurasi sistem yang kurang tepat. Kebocoran catatan keuangan bisa terjadi kalau backup database tidak dijaga atau diisolasi dengan benar. Pencurian fisik tetap menjadi ancaman meskipun lingkungan cukup aman. Gangguan rantai pasok sering dipicu faktor alam, misalnya badai.
 
