@@ -5,7 +5,7 @@
 1. [Project overview](#overview)
 2. [Context and environment](#context)
 3. [Risk register](#register)
-4. [Risk evaluation](#matrix)
+4. [Risk matrix](#matrix)
 5. [Insights and lessons learned](#insight)
 
 ---
@@ -25,20 +25,14 @@ Saya terlibat dalam tim keamanan siber di sebuah bank komersial yang sedang menj
 Bank melayani sekitar 2.000 rekening individu dan 200 rekening bisnis. Layanan keuangan dipromosikan melalui tim olahraga profesional dan jaringan bisnis lokal. Tingkat eksposur publik cukup tinggi. Reputasi menjadi hal krusial dalam operasional sehari-hari. Bank juga berada di bawah regulasi keuangan yang ketat. Pengelolaan dana, perlindungan data, dan ketersediaan kas harian harus sesuai standar Federal Reserve. Setiap gangguan keamanan bisa langsung berdampak ke operasional dan kepatuhan hukum.
 
 Aset utama yang jadi fokus dalam penilaian risiko ini ada dua, yaitu meliputi:
-
-#### Funds
-
-Dana menjadi aset paling kritis dalam operasional bank, baik berupa kas fisik maupun transaksi digital. Gangguan pada dana bisa langsung memengaruhi layanan nasabah, kepatuhan regulasi, dan kestabilan operasional harian.
-
-#### Financial data
-
-Data keuangan mencakup informasi nasabah, riwayat transaksi, dan database internal. Akses tidak sah atau perlindungan yang lemah berisiko memicu kebocoran data, penyalahgunaan dana, dan turunnya reputasi bank.
+- Dana menjadi aset paling kritis dalam operasional bank, baik berupa kas fisik maupun transaksi digital. Gangguan pada dana bisa langsung memengaruhi layanan nasabah, kepatuhan regulasi, dan kestabilan operasional harian
+- Data keuangan mencakup informasi nasabah, riwayat transaksi, dan database internal. Akses tidak sah atau perlindungan yang lemah berisiko memicu kebocoran data, penyalahgunaan dana, dan turunnya reputasi bank
 
 Kedua aset ini diprioritaskan karena saling bergantung dan berdampak langsung pada kepercayaan nasabah serta keberlangsungan bisnis bank.
 
 ---
 
-## ⚠️ Risk register <a name="identification">
+## 🚧 Risk register <a name="register">
 
 Penilaian risiko dilakukan untuk melihat seberapa rentan aset penting bank terhadap ancaman yang mungkin muncul. Kemungkinan (likelihood) menunjukkan seberapa besar peluang suatu risiko terjadi dalam operasi sehari-hari. Dampak (severity) menunjukkan seberapa besar kerugian finansial, reputasi, atau gangguan operasional jika risiko itu benar-benar terjadi. Prioritas (priority) dihitung dengan mengalikan likelihood dan severity supaya tim keamanan bisa fokus menanganinya mulai dari risiko paling kritikal.
 
@@ -56,7 +50,7 @@ Risiko seperti pembobolan email bisnis dan basis data pengguna biasanya muncul k
 
 ---
 
-## 📊 Risk mtrix <a name="matrix">
+## 📊 Risk matrix <a name="matrix">
 
 Matriks risiko ini dibuat untuk memvisualisasikan prioritas risiko dari Risk Register. Skor dihitung dengan mengalikan kemungkinan terjadinya risiko (likelihood) dan tingkat keparahannya (severity). Cara ini membantu pembaca cepat melihat risiko mana yang paling butuh perhatian tanpa harus membaca seluruh tabel.
 
